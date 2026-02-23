@@ -1,0 +1,27 @@
+Ctrl + X – Recorta a seleção atual.
+
+Ctrl + C – Copia a seleção atual.
+
+Ctrl + V – Cola a seleção atual.
+
+Ctrl + Z – Desfaz a última ação.
+
+Ctrl + Shift + Z – Refaz a última ação.
+
+Ctrl + G – Vai para uma linha específica do arquivo.
+
+Ctrl + Shift + L – Seleciona todas as ocorrências da seleção atual.
+
+Alt + Shift + seta para cima – Move a linha atual para cima.
+
+Alt + Shift + seta para baixo – Move a linha atual para baixo.
+
+Ctrl + D: Seleciona toda a palavra em questão.
+
+Ctrl + Shift + D: Duplica a linha atual.
+
+Ctrl + Shift + L: Seleciona todas as ocorrências da palavra selecionada.
+
+Ctrl + Shift + O: Ordena as linhas selecionadas em ordem crescente.
+
+Ctrl + Shift + N – Abre uma nova janela do VS Code.
